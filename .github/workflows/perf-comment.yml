@@ -5,7 +5,7 @@ name: Perf comment
 # this workflow only reads the rendered markdown artifact. It runs from the
 # default branch, so changes here take effect once merged.
 on:
-  workflow_run:
+  workflow_run: # zizmor: ignore[dangerous-triggers] never runs PR code, only posts its report
     workflows: [CI]
     types: [completed]
 
