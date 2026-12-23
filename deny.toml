@@ -18,6 +18,7 @@ allow = [
     "MIT",
     "MPL-2.0",     # colored
     "Unicode-3.0", # unicode-ident
+    "Zlib",        # foldhash
 ]
 confidence-threshold = 0.93
 
