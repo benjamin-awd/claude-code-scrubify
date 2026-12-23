@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.1](https://github.com/benjamin-awd/claude-code-scrubify/compare/scrub-history-v0.5.0...scrub-history-v0.5.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* **deps:** update serde_json and replace yanked crates ([cd90d6a](https://github.com/benjamin-awd/claude-code-scrubify/commit/cd90d6a057ec5ad73a06f0e407600faf228b60fa))
+* stop redacting claude.ai artifact links ([#33](https://github.com/benjamin-awd/claude-code-scrubify/issues/33)) ([5634aaa](https://github.com/benjamin-awd/claude-code-scrubify/commit/5634aaaf2416aa58d860b406eace04323f2efbf3))
+
 ## [0.5.0](https://github.com/benjamin-awd/claude-code-scrubify/compare/scrub-history-v0.4.0...scrub-history-v0.5.0) (2026-09-30)
 
 
